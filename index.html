@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonia Ashari | Professional Make Up Artist</title>
+    <meta name="description" content="Portfolio of Sonia Ashari, a Professional Make Up Artist.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#">Sonia Ashari</a>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#book">Book</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <div class="nav-socials">
+                <a href="https://www.instagram.com/soniashari/" target="_blank" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://wa.me/6281311989807?text=halo%20ingin%20tanya%20mengenai%20make%20up%2C%20boleh%20minta%20list%20harganya%3F"
+                    target="_blank" aria-label="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Enhancing Your Natural Beauty</h1>
+            <p>Professional Make Up Artist for your special moments.</p>
+            <a href="#portfolio" class="btn btn-primary">View Portfolio</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="assets/Foto%20Sonia%20Ashari%20Portofolio.jpeg" alt="Sonia Ashari">
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">About Me</h2>
+                    <p>Halo, saya <strong>Sonia Ashari</strong>. Saya adalah seorang Professional Make Up Artist yang
+                        berdedikasi untuk memancarkan kecantikan alami Anda. Dengan pengalaman merias berbagai karakter
+                        wajah, saya percaya bahwa setiap orang memiliki pesona tersendiri yang bisa ditonjolkan.</p>
+                    <p>Mulai dari makeup natural untuk acara kasual, hingga riasan glamor untuk hari bahagia seperti
+                        pernikahan, saya selalu menggunakan produk berkualitas tinggi dan teknik terkini untuk
+                        memastikan hasil yang tahan lama dan sempurna di depan kamera.</p>
+                    <a href="#book" class="btn btn-outline">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="section-container">
+            <h2 class="section-title text-center">My Work</h2>
+            <p class="section-subtitle text-center">A glimpse of my makeup artistry.</p>
+            <div class="portfolio-carousel-container">
+                <button class="carousel-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <div class="portfolio-slider-wrapper" id="portfolio-wrapper">
+                    <div class="portfolio-slider" id="portfolio-grid">
+                        <!-- Images will be injected here via JavaScript -->
+                    </div>
+                </div>
+                <button class="carousel-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+
+            <div class="portfolio-progress-bar">
+                <div class="portfolio-progress-fill" id="portfolio-progress"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Book Section -->
+    <section id="book" class="book">
+        <div class="section-container">
+            <h2 class="section-title text-center">BOOK NOW</h2>
+            <p class="section-subtitle text-center">Choose your preferred way to book a session.</p>
+
+            <div class="book-cards">
+                <a href="https://wa.me/6281311989807?text=halo%20ingin%20tanya%20mengenai%20make%20up%2C%20boleh%20minta%20list%20harganya%3F"
+                    target="_blank" class="book-card">
+                    <div class="book-icon wa-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>Fastest response for booking and pricing inquiries.</p>
+                    <span class="book-btn">Chat on WhatsApp</span>
+                </a>
+
+                <a href="https://www.instagram.com/soniashari/" target="_blank" class="book-card">
+                    <div class="book-icon ig-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3>Instagram</h3>
+                    <p>Check out my latest work and send a DM.</p>
+                    <span class="book-btn">Direct Message</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="section-container">
+            <h2 class="section-title text-center">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <details class="faq-item">
+                    <summary>Berapa lama proses makeup biasanya berlangsung?</summary>
+                    <div class="faq-content">
+                        <p>Proses makeup rata-rata memakan waktu sekitar 1,5 hingga 2 jam untuk makeup pesta/wisuda, dan
+                            2,5 hingga 3 jam untuk makeup pengantin, tergantung pada tingkat kerumitan dan gaya yang
+                            diinginkan.</p>
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary>Apakah menyediakan layanan home service?</summary>
+                    <div class="faq-content">
+                        <p>Ya, saya menyediakan layanan home service (datang ke lokasi klien) dengan tambahan biaya
+                            transport sesuai dengan jarak lokasi Anda.</p>
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary>Produk makeup apa yang digunakan?</summary>
+                    <div class="faq-content">
+                        <p>Saya menggunakan berbagai produk makeup high-end dan profesional yang aman, hypoallergenic,
+                            dan teruji ketahanannya (seperti MAC, Make Up For Ever, NARS, Estée Lauder, dsb) untuk
+                            memastikan hasil makeup flawless dan tahan lama.</p>
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary>Bagaimana cara booking jadwal?</summary>
+                    <div class="faq-content">
+                        <p>Booking jadwal dapat dilakukan dengan menghubungi saya via WhatsApp yang tertera. Booking
+                            dianggap sah setelah klien melakukan pembayaran Down Payment (DP).</p>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Sonia Ashari Make Up. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
